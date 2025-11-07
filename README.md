@@ -8,5 +8,5 @@
 
 ### Key Details
 | Director | Genre |
-| :--- | :--- | :--- |
+| ----------- | | ----------- |
 | Kim Won-Seok | Romance Slice-of-Life |
